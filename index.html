@@ -5,160 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mind Fitness Ltd | Strengthening Minds, Enhancing Performance</title>
 <meta name="description" content="Professional clinical and sports psychology services for individuals, athletes, teams and organizations in Nairobi and worldwide.">
+<meta name="theme-color" content="#0e0b14">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --navy: #12263f;
-    --navy-deep: #0b1829;
-    --teal: #1b9aaa;
-    --teal-dark: #157a87;
-    --gold: #e8b04a;
-    --bg: #f6f8fa;
-    --card: #ffffff;
-    --text: #25323f;
-    --muted: #5d6b79;
-    --radius: 16px;
-    --shadow: 0 6px 24px rgba(18, 38, 63, .08);
-    --wa: #25d366;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-  body { font-family: 'Inter', system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.65; }
-  img { max-width: 100%; display: block; }
-  a { color: inherit; text-decoration: none; }
-  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; color: var(--navy); }
-  .container { width: min(1120px, 92%); margin-inline: auto; }
-  section { padding: 88px 0; }
-
-  .eyebrow { display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--teal-dark); margin-bottom: 12px; }
-  .section-head { text-align: center; max-width: 640px; margin: 0 auto 52px; }
-  .section-head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 14px; }
-  .section-head p { color: var(--muted); }
-
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 999px; font-weight: 600; font-size: .95rem; border: 2px solid transparent; transition: transform .2s, background .2s, color .2s, border-color .2s; cursor: pointer; }
-  .btn:hover { transform: translateY(-2px); }
-  .btn-primary { background: var(--teal); color: #fff; }
-  .btn-primary:hover { background: var(--teal-dark); }
-  .btn-outline { border-color: rgba(255,255,255,.6); color: #fff; }
-  .btn-outline:hover { background: #fff; color: var(--navy); }
-  .btn-dark { background: var(--navy); color: #fff; }
-  .btn-dark:hover { background: var(--navy-deep); }
-
-  /* Header */
-  header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid #e6ebf0; }
-  .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-  .nav img { height: 46px; width: auto; }
-  .nav ul { display: flex; gap: 30px; list-style: none; align-items: center; }
-  .nav ul a { font-weight: 500; font-size: .95rem; color: var(--navy); transition: color .2s; }
-  .nav ul a:hover { color: var(--teal); }
-  .menu-toggle { display: none; background: none; border: 0; font-size: 1.7rem; color: var(--navy); cursor: pointer; }
-
-  /* Hero */
-  .hero { background: linear-gradient(135deg, var(--navy-deep), var(--navy) 60%, #1d4a63); color: #fff; padding: 84px 0 96px; }
-  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
-  .hero .eyebrow { color: var(--gold); }
-  .hero h1 { color: #fff; font-size: clamp(2.2rem, 5vw, 3.6rem); margin-bottom: 20px; }
-  .hero p.lead { font-size: 1.12rem; color: #d3dde7; max-width: 540px; margin-bottom: 32px; }
-  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
-  .badges { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 22px; max-width: 460px; }
-  .badges span { font-size: .88rem; color: #e8eef4; padding-left: 22px; position: relative; }
-  .badges span::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
-  .hero-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 24px; box-shadow: 0 24px 60px rgba(0,0,0,.35); border: 4px solid rgba(255,255,255,.12); }
-
-  /* About */
-  .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
-  .about-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .about-photos img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
-  .about-photos img:nth-child(2) { margin-top: 36px; }
-  .about-text h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 20px; }
-  .about-text p { color: var(--muted); margin-bottom: 16px; }
-  .tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
-  .tags span { background: #e3f3f5; color: var(--teal-dark); font-size: .85rem; font-weight: 600; padding: 7px 16px; border-radius: 999px; }
-  blockquote { border-left: 4px solid var(--gold); padding-left: 18px; font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--navy); font-style: italic; }
-
-  /* Services */
-  #services { background: #fff; }
-  .grid { display: grid; gap: 24px; }
-  .services-grid { grid-template-columns: repeat(4, 1fr); }
-  .card { background: var(--card); border-radius: var(--radius); padding: 30px 26px; box-shadow: var(--shadow); border: 1px solid #edf1f4; transition: transform .25s, box-shadow .25s; }
-  .card:hover { transform: translateY(-5px); box-shadow: 0 14px 34px rgba(18,38,63,.13); }
-  #services .card { background: var(--bg); }
-  .card .icon { font-size: 2rem; margin-bottom: 14px; }
-  .card h3 { font-size: 1.15rem; margin-bottom: 10px; }
-  .card p { color: var(--muted); font-size: .94rem; }
-
-  /* Partnerships */
-  .partner-grid { grid-template-columns: repeat(3, 1fr); margin-bottom: 28px; }
-  .partner-grid .card { border-top: 4px solid var(--teal); }
-  .mvv-grid { grid-template-columns: repeat(3, 1fr); }
-  .mvv-grid .card { background: var(--navy); border: 0; text-align: center; }
-  .mvv-grid .card h3 { color: #fff; }
-  .mvv-grid .card p { color: #c7d4e0; }
-
-  /* Contact */
-  #contact { background: linear-gradient(135deg, var(--navy-deep), var(--navy)); color: #fff; }
-  #contact h2, #contact h3 { color: #fff; }
-  #contact .eyebrow { color: var(--gold); }
-  #contact .section-head p { color: #d3dde7; }
-  .contact-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 52px; }
-  .btn-wa { background: var(--wa); color: #08331a; }
-  .btn-wa:hover { background: #1fb858; }
-  .contact-card { max-width: 760px; margin: 0 auto; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.15); border-radius: 20px; padding: 40px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 36px; align-items: center; }
-  .contact-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
-  .contact-card p { color: #d3dde7; margin-bottom: 22px; }
-  .contact-card .btn-primary { background: var(--gold); color: var(--navy-deep); }
-  .contact-card .btn-primary:hover { background: #f0c068; }
-  .available h4 { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-  .available ul { list-style: none; }
-  .available li { padding: 6px 0 6px 24px; position: relative; color: #e8eef4; font-size: .95rem; }
-  .available li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
-
-  /* Footer */
-  footer { background: var(--navy-deep); color: #aebccb; padding: 48px 0 32px; text-align: center; font-size: .9rem; }
-  footer img { height: 54px; width: auto; margin: 0 auto 16px; }
-  footer .tagline { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: #fff; margin-bottom: 8px; }
-  footer a:hover { color: var(--gold); }
-  footer .copy { margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.1); font-size: .82rem; }
-
-  /* Floating WhatsApp */
-  .wa-float { position: fixed; right: 22px; bottom: 22px; width: 58px; height: 58px; background: var(--wa); border-radius: 50%; display: grid; place-items: center; box-shadow: 0 8px 22px rgba(0,0,0,.3); z-index: 60; transition: transform .2s; }
-  .wa-float:hover { transform: scale(1.08); }
-  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
-
-  /* Responsive */
-  @media (max-width: 1000px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 860px) {
-    section { padding: 68px 0; }
-    .hero-grid, .about-grid, .contact-card { grid-template-columns: 1fr; }
-    .hero-photo { order: -1; max-width: 340px; }
-    .partner-grid, .mvv-grid { grid-template-columns: 1fr; }
-    .menu-toggle { display: block; }
-    .nav ul { position: absolute; top: 72px; left: 0; right: 0; background: #fff; flex-direction: column; gap: 0; padding: 8px 4% 20px; border-bottom: 1px solid #e6ebf0; display: none; align-items: stretch; }
-    .nav ul.open { display: flex; }
-    .nav ul li { padding: 12px 0; border-bottom: 1px solid #f0f3f6; }
-    .nav ul li:last-child { border: 0; padding-top: 16px; }
-  }
-  @media (max-width: 560px) {
-    .services-grid { grid-template-columns: 1fr; }
-    .badges { grid-template-columns: 1fr; }
-    .contact-card { padding: 28px 22px; }
-  }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
+<!-- Netlify Forms (record bookings and sign-ups; leave as is) -->
+<form name="booking" method="POST" data-netlify="true" hidden>
+  <input name="slot"><input name="name"><input name="phone"><input name="email">
+  <input name="payment_method"><input name="payment_reference"><input name="amount_kes">
+  <input name="country"><input name="currency"><input name="amount_local">
+</form>
+<form name="program" method="POST" data-netlify="true" hidden>
+  <input name="name"><input name="phone"><input name="goal">
+  <input name="plan"><input name="billing"><input name="sessions_per_month"><input name="total_kes"><input name="total_local"><input name="country"><input name="currency">
+</form>
+
+<header class="site">
   <div class="container nav">
-    <a href="#top" aria-label="Mind Fitness home"><img src="Mind_fitness_logo-01.png" alt="Mind Fitness Logo"></a>
+    <a class="brand" href="#top" aria-label="Mind Fitness home"><img src="images/logo.png" alt="Mind Fitness logo" width="56" height="56"></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     <ul id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#program">Program</a></li>
       <li><a href="#partnerships">Partnerships</a></li>
+      <li><a href="shop.html">Shop</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a class="btn btn-primary" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20session%20with%20Mind%20Fitness" target="_blank" rel="noopener">Book a Session</a></li>
+      <li><a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">Book Now</a></li>
     </ul>
   </div>
 </header>
@@ -173,8 +51,9 @@
         <h1>Strengthening Minds, Enhancing Performance.</h1>
         <p class="lead">Professional psychological services for individuals, athletes, teams and organizations. Evidence-based. Compassionate. Results-driven.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20session%20with%20Mind%20Fitness" target="_blank" rel="noopener">Book a Session</a>
-          <a class="btn btn-outline" href="#services">View Services</a>
+          <a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
+          <a class="btn btn-teal" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program">🏋️ Begin Fitness Program</a>
+          <a class="btn btn-outline" href="shop.html">👕 T-Shirt Shop</a>
         </div>
         <div class="badges">
           <span>MA Clinical Psychology</span>
@@ -184,7 +63,7 @@
         </div>
       </div>
       <div class="hero-photo">
-        <img src="tobias3.jpeg" alt="Tobias Otieno">
+        <img src="images/tobias-suit.jpg" alt="Tobias Otieno, Clinical and Sports Psychologist" width="853" height="1280">
       </div>
     </div>
   </section>
@@ -193,8 +72,8 @@
   <section id="about">
     <div class="container about-grid">
       <div class="about-photos">
-        <img src="tobias2.jpeg" alt="Tobias Otieno">
-        <img src="tobias1.jpeg" alt="Tobias Otieno">
+        <img src="images/tobias-portrait.jpg" alt="Portrait of Tobias Otieno" loading="lazy" width="900" height="1349">
+        <img src="images/tobias-studio.jpg" alt="Tobias Otieno in a radio studio" loading="lazy" width="1600" height="1067">
       </div>
       <div class="about-text">
         <span class="eyebrow">About Tobias</span>
@@ -231,7 +110,29 @@
         <div class="card"><div class="icon">📋</div><h3>Psychological Assessments</h3><p>Comprehensive psychological evaluations and diagnostic assessments for clinical, academic and occupational purposes.</p></div>
         <div class="card"><div class="icon">💻</div><h3>Online Telehealth Sessions</h3><p>Secure, confidential online counselling sessions available from anywhere in the world.</p></div>
       </div>
+      <div class="center-cta">
+        <p class="price-line">20-minute consultation: <strong data-price-kes="2000">KES 2,000</strong></p>
+        <a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
+      </div>
     </div>
+  </section>
+
+  <!-- Program -->
+  <section id="program">
+    <div class="container program-grid">
+      <div>
+        <span class="eyebrow">Mind Fitness Program</span>
+        <h2>Train Your Mind Like You Train Your Body</h2>
+        <p class="lead">Mental strength is built through practice. The Mind Fitness program brings clinical and sports psychology into a structured routine, for individuals, athletes and teams.</p>
+        <a class="btn btn-teal" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program">🏋️ Begin Fitness Program</a>
+      </div>
+      <ul class="program-points">
+        <li>Resilience and stress management</li>
+        <li>Confidence, focus and emotional regulation</li>
+        <li>Performance under pressure</li>
+      </ul>
+    </div>
+    <div class="container"><div id="plan-mount"></div></div>
   </section>
 
   <!-- Partnerships -->
@@ -254,6 +155,17 @@
     </div>
   </section>
 
+  <!-- Shop band -->
+  <section class="shop-band" aria-label="T-shirt shop">
+    <div class="container">
+      <div>
+        <h2>Wear your mind fitness</h2>
+        <p>Official Mind Fitness tees. Pay with M-Pesa, MoMo or PayPal.</p>
+      </div>
+      <a class="btn btn-dark" href="shop.html">👕 T-Shirt Shop</a>
+    </div>
+  </section>
+
   <!-- Contact -->
   <section id="contact">
     <div class="container">
@@ -269,10 +181,12 @@
       <div class="contact-card">
         <div>
           <h3>Book a Consultation</h3>
-          <p>Send us a message and we will get back to you within 24 hours.</p>
-          <a class="btn btn-primary" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20session%20with%20Mind%20Fitness" target="_blank" rel="noopener">Book a Session Now</a>
+          <p>Choose one of two available times, pay securely and we will confirm your appointment on WhatsApp.</p>
+          <p class="price-line">20-minute consultation: <strong data-price-kes="2000">KES 2,000</strong></p>
+          <p class="rate-note" data-rate-note></p>
+          <a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
         </div>
-        <div class="available">
+        <div>
           <h4>Available for:</h4>
           <ul>
             <li>Individual and group therapy</li>
@@ -280,18 +194,26 @@
             <li>Corporate wellness</li>
             <li>Online telehealth sessions</li>
           </ul>
+          <div class="pay-list">
+            <h4 style="margin-top:22px">Ways to pay</h4>
+            <ul>
+              <li><strong>M-Pesa and WhatsApp:</strong> +254 729 694 865</li>
+              <li><strong>MoMo:</strong> +250 792 865 658</li>
+              <li><strong>PayPal:</strong> mindfitness88@gmail.com</li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="site">
   <div class="container">
-    <img src="Mind_fitness_logo-01.png" alt="Mind Fitness Logo">
+    <img src="images/logo.png" alt="Mind Fitness logo" width="84" height="84" loading="lazy">
     <p class="tagline">Strengthening Minds, Enhancing Performance.</p>
     <p>Mind Fitness Ltd &nbsp;|&nbsp; Nairobi, Kenya &nbsp;|&nbsp; Available Worldwide</p>
-    <p><a href="https://wa.me/254729694865" target="_blank" rel="noopener">+254 729 694 865</a></p>
+    <p class="links"><a href="shop.html">T-Shirt Shop</a> <a href="https://wa.me/254729694865" target="_blank" rel="noopener">+254 729 694 865</a></p>
     <p class="copy">© 2026 Mind Fitness Ltd. All rights reserved.</p>
   </div>
 </footer>
@@ -300,17 +222,22 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.19 1.6 6.01L4 29l8.14-1.56a12 12 0 0 0 3.9.65h.01C22.68 28.09 28 22.7 28 16.07 28 9.4 22.68 3 16.04 3zm0 22.06h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.83.93.95-4.7-.24-.38a9.96 9.96 0 0 1-1.54-5.26c0-5.5 4.5-9.97 10.03-9.97 5.52 0 10.01 4.47 10.01 9.98 0 5.5-4.5 9.02-8.9 9.02zm5.5-7.47c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.48.7.3 1.26.48 1.7.62.72.23 1.36.2 1.87.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35z"/></svg>
 </a>
 
+<script src="currency.js"></script>
+<script src="plan.js"></script>
+<script src="checkout.js" defer></script>
 <script>
-  const toggle = document.getElementById('menuToggle');
-  const links = document.getElementById('navLinks');
-  toggle.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
+  var toggle = document.getElementById('menuToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function () {
+    var open = links.classList.toggle('open');
     toggle.setAttribute('aria-expanded', open);
   });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    links.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-  }));
+  links.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
+  });
 </script>
 </body>
 </html>

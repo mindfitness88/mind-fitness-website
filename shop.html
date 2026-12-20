@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-Shirt Shop | Mind Fitness Ltd</title>
+<meta name="description" content="Official Mind Fitness tees. Pick your design, colour and size, pay with M-Pesa, MoMo or PayPal and confirm your order on WhatsApp.">
+<meta name="theme-color" content="#0e0b14">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Netlify Forms (records tee orders; leave as is) -->
+<form name="order" method="POST" data-netlify="true" hidden>
+  <input name="name"><input name="phone"><input name="location">
+  <input name="item"><input name="colour"><input name="size"><input name="quantity">
+  <input name="payment_method"><input name="payment_reference"><input name="amount_kes"><input name="country"><input name="currency"><input name="amount_local">
+</form>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Mind Fitness home"><img src="images/logo.png" alt="Mind Fitness logo" width="56" height="56"></a>
+    <ul style="display:flex">
+      <li><a href="index.html">← Back to Mind Fitness</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="announce">New merch drop · Official Mind Fitness tees</div>
+
+<main>
+  <section class="shop">
+    <div class="container shop-grid">
+      <div class="preview" id="preview" aria-live="polite"></div>
+
+      <div class="shop-info">
+        <span class="eyebrow">Mind Fitness Merch</span>
+        <h1 id="design-name">Mind Fitness Logo Tee</h1>
+        <p class="blurb" id="design-blurb"></p>
+        <p class="tee-price"><strong id="tee-price" data-price-usd="15">USD 15</strong> per tee</p>
+        <p class="rate-note" data-rate-note></p>
+        <p class="spec">Sizes S to XXL · 4 colours · Delivery fee confirmed on WhatsApp</p>
+
+        <p class="opt-label">Pick your design</p>
+        <div class="chips" id="design-chips"></div>
+
+        <p class="opt-label">Pick your colour: <span id="colour-name"></span></p>
+        <div class="swatches" id="swatches"></div>
+
+        <p class="opt-label">Pick your size</p>
+        <div class="chips" id="size-chips"></div>
+
+        <p class="opt-label">Quantity</p>
+        <div class="qty">
+          <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+          <output id="qty" aria-live="polite">1</output>
+          <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+        </div>
+
+        <div class="total-row">
+          <div>Total<small>Delivery is added once we confirm your location</small></div>
+          <div id="total">KES 0</div>
+        </div>
+        <p class="shop-error" id="shop-error" role="alert"></p>
+        <button type="button" class="btn btn-primary" id="checkout" style="width:100%">Checkout</button>
+        <noscript><p class="shop-error">Please enable JavaScript to order, or message us on WhatsApp: +254 729 694 865.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How ordering works</span>
+        <h2>Three simple steps</h2>
+      </div>
+      <div class="grid steps3">
+        <div class="card"><div class="num">1</div><h3>Pay</h3><p>Pay with M-Pesa, MoMo or PayPal. The checkout shows you exactly where to send it.</p></div>
+        <div class="card"><div class="num">2</div><h3>Enter your code</h3><p>Paste the confirmation code from your payment message so we can match your payment.</p></div>
+        <div class="card"><div class="num">3</div><h3>Send on WhatsApp</h3><p>Your order opens in WhatsApp, ready to send. We confirm payment and arrange delivery with you there.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <img src="images/logo.png" alt="Mind Fitness logo" width="84" height="84" loading="lazy">
+    <p class="tagline">Strengthening Minds, Enhancing Performance.</p>
+    <p>Mind Fitness Ltd &nbsp;|&nbsp; Nairobi, Kenya &nbsp;|&nbsp; Available Worldwide</p>
+    <p class="links"><a href="index.html">Home</a> <a href="https://wa.me/254729694865" target="_blank" rel="noopener">+254 729 694 865</a></p>
+    <p class="copy">© 2026 Mind Fitness Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="currency.js"></script>
+<script src="checkout.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
