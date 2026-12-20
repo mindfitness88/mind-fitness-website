@@ -28,13 +28,13 @@
   function shirtSVG(design, colour) {
     var ink = colour.ink, art = "";
     if (design.id === "logo") {
-      art = '<image href="images/logo.png" x="120" y="108" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>';
+      art = '<image href="logo.png" x="120" y="108" width="160" height="160" preserveAspectRatio="xMidYMid meet"/>';
     } else if (design.id === "strong") {
-      art = '<image href="images/logo.png" x="170" y="106" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>' +
+      art = '<image href="logo.png" x="170" y="106" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>' +
         '<text x="200" y="212" text-anchor="middle" font-size="36" font-weight="700" letter-spacing="2" fill="' + ink + '" font-family="' + FONT + '">STRONG</text>' +
         '<text x="200" y="252" text-anchor="middle" font-size="36" font-weight="700" letter-spacing="6" fill="' + ink + '" font-family="' + FONT + '">MIND</text>';
     } else {
-      art = '<image href="images/logo.png" x="170" y="106" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>' +
+      art = '<image href="logo.png" x="170" y="106" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>' +
         '<text x="200" y="204" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="2" fill="' + ink + '" font-family="' + FONT + '">THE UNPLUGGED</text>' +
         '<text x="200" y="240" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="2" fill="' + ink + '" font-family="' + FONT + '">THERAPIST</text>';
     }
