@@ -18,7 +18,11 @@
 <form name="booking" method="POST" data-netlify="true" hidden>
   <input name="slot"><input name="name"><input name="phone"><input name="email">
   <input name="payment_method"><input name="payment_reference"><input name="amount_kes">
-  <input name="country"><input name="currency"><input name="amount_local">
+  <input name="country"><input name="currency"><input name="amount_local"><input name="day"><input name="part">
+</form>
+<form name="counselling" method="POST" data-netlify="true" hidden>
+  <input name="service"><input name="option"><input name="duration"><input name="price"><input name="day"><input name="part"><input name="name"><input name="phone"><input name="email">
+  <input name="payment_method"><input name="payment_reference"><input name="amount_kes"><input name="country"><input name="currency"><input name="amount_local">
 </form>
 <form name="program" method="POST" data-netlify="true" hidden>
   <input name="name"><input name="phone"><input name="goal">
@@ -36,7 +40,9 @@
       <li><a href="#partnerships">Partnerships</a></li>
       <li><a href="shop.html">Shop</a></li>
       <li><a href="#contact">Contact</a></li>
-      <li><a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">Book Now</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Min Consultation</a></li>
+      <li class="nav-extra"><a class="btn btn-teal" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program">🏋️ Begin Fitness Program</a></li>
+      <li class="nav-extra"><a class="btn btn-gold" href="shop.html">👕 T-Shirt Shop</a></li>
     </ul>
   </div>
 </header>
@@ -51,9 +57,9 @@
         <h1>Strengthening Minds, Enhancing Performance.</h1>
         <p class="lead">Professional psychological services for individuals, athletes, teams and organizations. Evidence-based. Compassionate. Results-driven.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
-          <a class="btn btn-teal" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program">🏋️ Begin Fitness Program</a>
-          <a class="btn btn-outline" href="shop.html">👕 T-Shirt Shop</a>
+          <a class="btn btn-cta btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
+          <a class="btn btn-cta btn-teal" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program">🏋️ Begin Fitness Program</a>
+          <a class="btn btn-cta btn-gold" href="shop.html">👕 T-Shirt Shop</a>
         </div>
         <div class="badges">
           <span>MA Clinical Psychology</span>
@@ -101,18 +107,37 @@
         <p>Evidence-based interventions tailored to your unique needs and goals.</p>
       </div>
       <div class="grid services-grid">
-        <div class="card"><div class="icon">🧠</div><h3>Individual Psychotherapy</h3><p>One-on-one therapy for anxiety, depression, trauma, stress, relationship concerns and personal growth.</p></div>
-        <div class="card"><div class="icon">🎯</div><h3>Sports and Performance Psychology</h3><p>Mental skills training for athletes and teams including confidence, focus, emotional regulation and performance under pressure.</p></div>
-        <div class="card"><div class="icon">👪</div><h3>Child and Adolescent Mental Health</h3><p>Therapeutic support for children and teenagers navigating emotional, behavioural and developmental challenges.</p></div>
-        <div class="card"><div class="icon">💼</div><h3>Corporate Wellness Programs</h3><p>Employee Assistance Programs, resilience training, leadership development and mental health awareness for organizations.</p></div>
-        <div class="card"><div class="icon">👥</div><h3>Couples and Family Therapy</h3><p>Strengthening relationships, improving communication and resolving conflict within families and partnerships.</p></div>
-        <div class="card"><div class="icon">😎</div><h3>Men's Mental Health</h3><p>A safe, judgement-free space for men to address emotional wellbeing, stress, identity and life transitions.</p></div>
-        <div class="card"><div class="icon">📋</div><h3>Psychological Assessments</h3><p>Comprehensive psychological evaluations and diagnostic assessments for clinical, academic and occupational purposes.</p></div>
-        <div class="card"><div class="icon">💻</div><h3>Online Telehealth Sessions</h3><p>Secure, confidential online counselling sessions available from anywhere in the world.</p></div>
+        <div class="card svc-card"><div class="icon">🧠</div><h3>Individual Psychotherapy</h3><p>One-on-one therapy for anxiety, depression, trauma, stress, relationship concerns and personal growth.</p>
+          <p class="svc-price"><strong data-price-kes="5000">KES 5,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="individual" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">🎯</div><h3>Sports and Performance Psychology</h3><p>Mental skills training for athletes and teams including confidence, focus, emotional regulation and performance under pressure.</p>
+          <p class="svc-price"><strong data-price-kes="5000">KES 5,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="sports" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">👪</div><h3>Child and Adolescent Mental Health</h3><p>Therapeutic support for children and teenagers navigating emotional, behavioural and developmental challenges.</p>
+          <p class="svc-price"><strong data-price-kes="5000">KES 5,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="child" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">💼</div><h3>Corporate Wellness Programs</h3><p>Employee Assistance Programs, resilience training, leadership development and mental health awareness for organizations.</p>
+          <p class="svc-price">From <strong data-price-kes="15000">KES 15,000</strong> · quote for ongoing programs</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="corporate" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">👥</div><h3>Couples and Family Therapy</h3><p>Strengthening relationships, improving communication and resolving conflict within families and partnerships.</p>
+          <p class="svc-price"><strong data-price-kes="8000">KES 8,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="couples" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">😎</div><h3>Men's Mental Health</h3><p>A safe, judgement-free space for men to address emotional wellbeing, stress, identity and life transitions.</p>
+          <p class="svc-price"><strong data-price-kes="5000">KES 5,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="mens" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">📋</div><h3>Psychological Assessments</h3><p>Comprehensive psychological evaluations and diagnostic assessments for clinical, academic and occupational purposes.</p>
+          <p class="svc-price"><strong data-price-kes="10000">KES 10,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="assessments" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
+        <div class="card svc-card"><div class="icon">💻</div><h3>Online Telehealth Sessions</h3><p>Secure, confidential online counselling sessions available from anywhere in the world.</p>
+          <p class="svc-price"><strong data-price-kes="4000">KES 4,000</strong> · 60 min</p>
+          <a class="btn btn-primary btn-sm" data-action="counselling" data-service="telehealth" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">Book this session</a></div>
       </div>
       <div class="center-cta">
-        <p class="price-line">20-minute consultation: <strong data-price-kes="2000">KES 2,000</strong></p>
-        <a class="btn btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
+        <p class="price-line">Not sure where to start? 20-minute consultation: <strong data-price-kes="2000">KES 2,000</strong></p>
+        <div class="cta-pair">
+          <a class="btn btn-cta btn-primary" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness">📅 Book a 20-Minute Consultation</a>
+          <a class="btn btn-cta btn-dark" data-action="counselling" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20counselling%20session%20with%20Mind%20Fitness">🗓️ Choose a Counselling Session</a>
+        </div>
       </div>
     </div>
   </section>
@@ -217,6 +242,12 @@
     <p class="copy">© 2026 Mind Fitness Ltd. All rights reserved.</p>
   </div>
 </footer>
+
+<nav class="cta-bar" aria-label="Quick actions">
+  <a class="cta-book" data-action="book" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20consultation%20with%20Mind%20Fitness"><span>📅</span>Book Consultation</a>
+  <a class="cta-prog" data-action="program" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20begin%20the%20Mind%20Fitness%20program"><span>🏋️</span>Fitness Program</a>
+  <a class="cta-shop" href="shop.html"><span>👕</span>T-Shirt Shop</a>
+</nav>
 
 <a class="wa-float" href="https://wa.me/254729694865?text=Hi%2C%20I%20would%20like%20to%20book%20a%20session%20with%20Mind%20Fitness" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.4 4 15.03c0 2.12.55 4.19 1.6 6.01L4 29l8.14-1.56a12 12 0 0 0 3.9.65h.01C22.68 28.09 28 22.7 28 16.07 28 9.4 22.68 3 16.04 3zm0 22.06h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.83.93.95-4.7-.24-.38a9.96 9.96 0 0 1-1.54-5.26c0-5.5 4.5-9.97 10.03-9.97 5.52 0 10.01 4.47 10.01 9.98 0 5.5-4.5 9.02-8.9 9.02zm5.5-7.47c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.95 1.18-.18.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.58-.5-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.48.7.3 1.26.48 1.7.62.72.23 1.36.2 1.87.12.57-.08 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35z"/></svg>
