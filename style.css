@@ -342,3 +342,20 @@ footer.site .copy { margin-top: 22px; padding-top: 20px; border-top: 1px solid r
 .mf-selected { background: #effaf8; border: 1px solid #bfe6df; color: var(--ink); border-radius: 12px; padding: 12px 14px; margin-top: 10px; font-size: .9rem; font-weight: 600; }
 
 @media (max-width: 860px) { .cta-bar { display: grid; } }
+
+/* ---------- Social buttons ---------- */
+.social { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.soc { display: inline-flex; align-items: center; gap: 10px; padding: 12px 22px; border-radius: 999px; color: #fff; font-weight: 700; font-size: .95rem; transition: transform .15s, box-shadow .15s; box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
+.soc svg { width: 22px; height: 22px; flex: none; }
+.soc:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, .32); color: #fff; }
+.soc:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.soc-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 28%, #dc2743 55%, #cc2366 78%, #bc1888 100%); }
+.soc-yt { background: #e00000; }
+.soc-tt { background: #0d0d0d; border: 2px solid #25f4ee; box-shadow: 3px 3px 0 #fe2c55; }
+.follow { margin-top: 40px; text-align: center; }
+.follow h3 { margin-bottom: 16px; color: var(--ink); }
+.social-sm { margin: 4px 0 14px; }
+.social-sm .soc { padding: 9px 16px; font-size: .85rem; }
+.social-sm .soc svg { width: 18px; height: 18px; }
+footer.site .soc:hover { color: #fff; }
+@media (max-width: 480px) { .social-lg .soc { flex: 1 1 100%; justify-content: center; } }
